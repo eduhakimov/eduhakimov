@@ -9,7 +9,7 @@
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Bahtiyor-Hakimov-2)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahtiyorjon-hakimov-6489a4337/)
 [![Website](https://img.shields.io/badge/Publications-eduhakimov.github.io-222?logo=githubpages&logoColor=white)](https://eduhakimov.github.io)
-[![Achievements](https://img.shields.io/badge/Achievements-43%20international%20certificates-F5A623?logo=coursera&logoColor=white)](https://eduhakimov.github.io/yutuqlar/)
+[![Achievements](https://img.shields.io/badge/Achievements-45%20international%20certificates-F5A623?logo=coursera&logoColor=white)](https://eduhakimov.github.io/yutuqlar/)
 [![YouTube](https://img.shields.io/badge/YouTube-Bahtiyor__Studio-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@Bahtiyor_Studio)
 [![Telegram](https://img.shields.io/badge/Telegram-GrafikDizayn__Hakimov-26A5E4?logo=telegram&logoColor=white)](https://t.me/GrafikDizayn_Hakimov)
 
@@ -23,16 +23,16 @@ I teach computer graphics as an assistant lecturer at Andijan State University a
 - 📘 Co-author of the textbook **"Computer Graphics"** (2024, 162 pp., Ministry approval No. 571-11)
 - 🧾 **6 registration certificates** for software and databases (Ministry of Justice of Uzbekistan)
 - 🏅 **Beruniy State Scholarship** holder (2024/2025); bachelor's degree with honours (GPA 4.94)
-- 🎓 **43 international certificates**: Google Certified Educator, IBM, Adobe, Google UX, CalArts, Cisco, ISO/IEC 27001 — [verified list](https://eduhakimov.github.io/yutuqlar/)
+- 🎓 **45 international certificates**: Google Certified Educator, IBM, Adobe, Google UX, CalArts, Cisco, ISO/IEC 27001 — [verified list](https://eduhakimov.github.io/yutuqlar/)
 - 🧑‍🏫 Free interactive course **"Computer Literacy"** (72 lessons, Uzbek) — [eduhakimov.github.io/savodxonlik](https://eduhakimov.github.io/savodxonlik/)
 
 ### 🇺🇿 O'zbekcha
 
-Andijon davlat universiteti Kompyuter injiniringi kafedrasida stajer-o'qituvchi sifatida kompyuter grafikasidan dars beraman, "Kompyuter tizimlari va ularning dasturiy ta'minoti" mutaxassisligi magistrantiman. Ilmiy yo'nalishim — Adobe After Effects muhitida 2D personaj animatsiyasini avtomatlashtirish, UI/UX va kompyuter grafikasi. 47 ta ilmiy ish, "Kompyuter grafikasi" o'quv qo'llanmasi hammuallifi, 6 ta dasturiy mahsulot/ma'lumotlar bazasi guvohnomasi, Beruniy nomidagi davlat stipendiyasi sohibi (2024/2025). Google, IBM, Adobe, Cisco va boshqa tashkilotlarning 43 ta xalqaro sertifikati: [yutuqlar ro'yxati](https://eduhakimov.github.io/yutuqlar/).
+Andijon davlat universiteti Kompyuter injiniringi kafedrasida stajer-o'qituvchi sifatida kompyuter grafikasidan dars beraman, "Kompyuter tizimlari va ularning dasturiy ta'minoti" mutaxassisligi magistrantiman. Ilmiy yo'nalishim — Adobe After Effects muhitida 2D personaj animatsiyasini avtomatlashtirish, UI/UX va kompyuter grafikasi. 47 ta ilmiy ish, "Kompyuter grafikasi" o'quv qo'llanmasi hammuallifi, 6 ta dasturiy mahsulot/ma'lumotlar bazasi guvohnomasi, Beruniy nomidagi davlat stipendiyasi sohibi (2024/2025). Google, IBM, Adobe, Cisco va boshqa tashkilotlarning 45 ta xalqaro sertifikati: [yutuqlar ro'yxati](https://eduhakimov.github.io/yutuqlar/).
 
 ### 🇷🇺 Русский
 
-Преподаватель-стажёр: преподаю компьютерную графику на кафедре компьютерного инжиниринга Андижанского государственного университета, магистрант по специальности «Компьютерные системы и их программное обеспечение». Исследую автоматизацию 2D-анимации персонажей в Adobe After Effects, UI/UX, обработку изображений в MATLAB и моделирование трафика в SUMO GUI. 47 научных работ, соавтор учебного пособия «Компьютерная графика», 6 свидетельств о регистрации программ и баз данных, стипендиат государственной стипендии имени Беруни. 43 международных сертификата (Google, IBM, Adobe, Cisco и др.): [список достижений](https://eduhakimov.github.io/yutuqlar/).
+Преподаватель-стажёр: преподаю компьютерную графику на кафедре компьютерного инжиниринга Андижанского государственного университета, магистрант по специальности «Компьютерные системы и их программное обеспечение». Исследую автоматизацию 2D-анимации персонажей в Adobe After Effects, UI/UX, обработку изображений в MATLAB и моделирование трафика в SUMO GUI. 47 научных работ, соавтор учебного пособия «Компьютерная графика», 6 свидетельств о регистрации программ и баз данных, стипендиат государственной стипендии имени Беруни. 45 международных сертификатов (Google, IBM, Adobe, Cisco и др.): [список достижений](https://eduhakimov.github.io/yutuqlar/).
 
 ---
 
