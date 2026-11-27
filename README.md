@@ -30,6 +30,9 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - 🎨 Interactive course **"Computer Graphics"** (15 lectures + 21 practicals: Photoshop, Illustrator, CorelDRAW, InDesign; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/grafika](https://eduhakimov.github.io/grafika/)
 - 🎬 Interactive course **"Computer Animation"** (15 lectures + 21 labs: 2D/3D, rigging, physics, particles, rendering; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/animatsiya](https://eduhakimov.github.io/animatsiya/)
 - 🐍 Interactive course **"Programming Fundamentals"** (12 lectures + 21 practicals, Python in the browser with auto-checked tasks) — [eduhakimov.github.io/dasturlash](https://eduhakimov.github.io/dasturlash/)
+- 📊 Interactive course **"Digital Information Technologies"** (18 lectures + 18 practicals: surveys, Word/Excel, statistics and visualization for sociological research) — [eduhakimov.github.io/raqamli-texnologiyalar](https://eduhakimov.github.io/raqamli-texnologiyalar/)
+- 🧮 Interactive course **"Theory of Algorithms"** (15 lectures + 21 lab works: data structures, searching and sorting with animations and Python in the browser) — [eduhakimov.github.io/algoritmlar](https://eduhakimov.github.io/algoritmlar/)
+- 💹 Interactive course **"ICT and Systems in Economics"** (14 lectures + 14 practicals: spreadsheets, databases, e-business and AI with business cases) — [eduhakimov.github.io/iqtisodiyotda-akt](https://eduhakimov.github.io/iqtisodiyotda-akt/)
 
 ### 🇺🇿 O'zbekcha
 
