@@ -36,6 +36,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Databases"** (15 lectures + 21 practicals: SQL in in-browser SQLite with real-life cases) — [eduhakimov.github.io/malumotlar-bazasi](https://eduhakimov.github.io/malumotlar-bazasi/)
 - Interactive course **"Introduction to Web Programming"** (15 lectures + 21 lab works: HTML, CSS, JavaScript and PHP in live editors) — [eduhakimov.github.io/veb-dasturlash](https://eduhakimov.github.io/veb-dasturlash/)
 - Interactive course **"Computer Networks"** (15 lectures + 21 practicals: network simulators, a Cisco-style console and in-browser Python) — [eduhakimov.github.io/tarmoqlar](https://eduhakimov.github.io/tarmoqlar/)
+- Interactive course **"Computer Organization"** (15 lectures + 21 practicals: CPU, memory, I/O and interrupts in simulators) — [eduhakimov.github.io/kompyuter-tashkil-etish](https://eduhakimov.github.io/kompyuter-tashkil-etish/)
 
 ### 🇺🇿 O'zbekcha
 
