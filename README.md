@@ -46,29 +46,29 @@ Andijon davlat universiteti Kompyuter injiniringi kafedrasida o'qituvchi sifatid
 
 ### Desktop dasturlar to'plami / Desktop applications
 
-Windows 10/11 uchun 39 ta dastur. Hammasi internetsiz ishlaydi, o'zbek, rus va ingliz tillarida, yorug' va qorong'i mavzuda. Har birini GitHub Releases sahifasidan bitta fayl qilib yuklab olish mumkin.
+Windows 10/11 uchun 39 ta dastur. Hammasi internetsiz ishlaydi, o'zbek, rus va ingliz tillarida, yorug' va qorong'i mavzuda. Ochiq dasturlarni GitHub Releases sahifasidan bitta fayl qilib yuklab olish mumkin, qolganlari haqida batafsil: https://eduhakimov.github.io/ishlar/#dasturlar
 
-39 Windows 10/11 desktop apps. All work offline, in Uzbek, Russian and English, with light and dark themes. Each ships as a single download on its Releases page.
+39 Windows 10/11 desktop apps. All work offline, in Uzbek, Russian and English, with light and dark themes. Open apps ship as a single download on their Releases page; the rest are described at https://eduhakimov.github.io/ishlar/#dasturlar
 
 **Dizayn va media / Design and media**
 
 | Dastur | Tavsif | Yuklab olish |
 |---|---|---|
 | [Shrift ko'rgazmasi](https://github.com/eduhakimov/shrift-korgazmasi) | O'rnatilgan shriftlarni ko'rish va taqqoslash. | [v1.0.2](https://github.com/eduhakimov/shrift-korgazmasi/releases/latest) |
-| [Mockup qo'ygich](https://github.com/eduhakimov/mockup-qoygich) | Logotip yoki dizaynni vizitka, futbolka, krujka, afisha, telefon, quti, sumka va peshlavha mockuplariga perspektiv bilan joylashtiradi. | [v1.0.2](https://github.com/eduhakimov/mockup-qoygich/releases/latest) |
+| [Mockup qo'ygich](https://eduhakimov.github.io/ishlar/d-mockup-qoygich.html) | Logotip yoki dizaynni vizitka, futbolka, krujka, afisha, telefon, quti, sumka va peshlavha mockuplariga perspektiv bilan joylashtiradi. | [Tavsif](https://eduhakimov.github.io/ishlar/d-mockup-qoygich.html) |
 | [Mijoz buyurtmalari daftari](https://github.com/eduhakimov/buyurtmalar-daftari) | Frilanser dizayner uchun buyurtmalar daftari: mijozlar, buyurtmalar, oldindan to'lov va to'lovlar, muddatlar, qarzlar va oylik daromad. | [v1.0.2](https://github.com/eduhakimov/buyurtmalar-daftari/releases/latest) |
 | [Proyekt papkasi yaratuvchi](https://github.com/eduhakimov/proyekt-papkasi) | Yangi loyiha uchun standart papkalar tuzilmasini bir bosishda yaratadi. | [v1.0.2](https://github.com/eduhakimov/proyekt-papkasi/releases/latest) |
 | [FFmpeg qobig'i](https://github.com/eduhakimov/video-konvertor) | FFmpeg uchun qulay oyna. | [v1.0.2](https://github.com/eduhakimov/video-konvertor/releases/latest) |
-| [Avtomatik subtitr](https://github.com/eduhakimov/avtomatik-subtitr) | Video va audiodagi nutqni internetsiz matnga aylantiradi va subtitr yaratadi: o'zbek, rus, ingliz, turk va boshqa tillar. | [v1.0.2](https://github.com/eduhakimov/avtomatik-subtitr/releases/latest) |
+| [Avtomatik subtitr](https://eduhakimov.github.io/ishlar/d-avtomatik-subtitr.html) | Video va audiodagi nutqni internetsiz matnga aylantiradi va subtitr yaratadi: o'zbek, rus, ingliz, turk va boshqa tillar. | [Tavsif](https://eduhakimov.github.io/ishlar/d-avtomatik-subtitr.html) |
 | [Rington yasovchi](https://github.com/eduhakimov/rington-yasovchi) | Istalgan qo'shiqdan telefon uchun rington yasaydi. | [v1.0.2](https://github.com/eduhakimov/rington-yasovchi/releases/latest) |
-| [Ovozli yordamchi](https://github.com/eduhakimov/ovozli-yordamchi) | Windows uchun internetsiz ishlaydigan ovozli yordamchi. | [v1.0.2](https://github.com/eduhakimov/ovozli-yordamchi/releases/latest) |
+| [Ovozli yordamchi](https://eduhakimov.github.io/ishlar/d-ovozli-yordamchi.html) | Windows uchun internetsiz ishlaydigan ovozli yordamchi. | [Tavsif](https://eduhakimov.github.io/ishlar/d-ovozli-yordamchi.html) |
 
 **Qurilish va muhandislik / Construction and engineering**
 
 | Dastur | Tavsif | Yuklab olish |
 |---|---|---|
-| [Qurilish kalkulyatori](https://github.com/eduhakimov/qurilish-kalkulyatori) | Qurilish materiallari kalkulyatori: g'isht devor, beton, armatura, bo'yoq, plitka/laminat, suvoq/styajka va tom uchun materiallar miqdori va narxi. | [v1.0.2](https://github.com/eduhakimov/qurilish-kalkulyatori/releases/latest) |
-| [Chizma ramkasi va shtamp](https://github.com/eduhakimov/chizma-shtamp) | GOST 2.104 (1-shakl, 185×55 mm) bo'yicha chizma ramkasi va asosiy yozuvni to'ldiruvchi dastur. | [v1.0.2](https://github.com/eduhakimov/chizma-shtamp/releases/latest) |
+| [Qurilish kalkulyatori](https://eduhakimov.github.io/ishlar/d-qurilish-kalkulyatori.html) | Qurilish materiallari kalkulyatori: g'isht devor, beton, armatura, bo'yoq, plitka/laminat, suvoq/styajka va tom uchun materiallar miqdori va narxi. | [Tavsif](https://eduhakimov.github.io/ishlar/d-qurilish-kalkulyatori.html) |
+| [Chizma ramkasi va shtamp](https://eduhakimov.github.io/ishlar/d-chizma-shtamp.html) | GOST 2.104 (1-shakl, 185×55 mm) bo'yicha chizma ramkasi va asosiy yozuvni to'ldiruvchi dastur. | [Tavsif](https://eduhakimov.github.io/ishlar/d-chizma-shtamp.html) |
 | [Xona maydoni hisobchisi](https://github.com/eduhakimov/xona-maydoni) | Xonalar eksplikatsiyasini tuzish uchun dastur. | [v1.0.2](https://github.com/eduhakimov/xona-maydoni/releases/latest) |
 | [Birlik konvertori](https://github.com/eduhakimov/birlik-konvertori) | Qurilish, muhandislik va kundalik hisob-kitoblar uchun o'lchov birliklarini o'tkazuvchi dastur. | [v1.0.2](https://github.com/eduhakimov/birlik-konvertori/releases/latest) |
 
@@ -79,7 +79,7 @@ Windows 10/11 uchun 39 ta dastur. Hammasi internetsiz ishlaydi, o'zbek, rus va i
 | [BMI formatlovchi](https://github.com/eduhakimov/bmi-formatlovchi) | Bitiruv malakaviy ishi (.docx) ni OTM talablari bo'yicha tekshiradi va formatlaydi. | [v1.0.2](https://github.com/eduhakimov/bmi-formatlovchi/releases/latest) |
 | [Adabiyotlar ro'yxati generatori](https://github.com/eduhakimov/adabiyotlar-royxati) | Bitiruv ishi, dissertatsiya va maqolalar uchun foydalanilgan adabiyotlar ro'yxatini tuzadi. | [v1.0.2](https://github.com/eduhakimov/adabiyotlar-royxati/releases/latest) |
 | [Prezentatsiya shablonchisi](https://github.com/eduhakimov/prezentatsiya-shablonchisi) | Oddiy matnli rejadan PowerPoint (.pptx) taqdimot yasaydi. | [v1.0.2](https://github.com/eduhakimov/prezentatsiya-shablonchisi/releases/latest) |
-| [Lotin-kirill konvertori](https://github.com/eduhakimov/lotin-kirill) | O'zbek matnini uch yozuv orasida o'giruvchi dastur: rasmiy lotin (oʻ, gʻ, ʼ to'g'ri belgilar bilan), kirill va "yangi lotin" (Ş, Ç, Ğ). | [v1.0.2](https://github.com/eduhakimov/lotin-kirill/releases/latest) |
+| [Lotin-kirill konvertori](https://eduhakimov.github.io/ishlar/d-lotin-kirill.html) | O'zbek matnini uch yozuv orasida o'giruvchi dastur: rasmiy lotin (oʻ, gʻ, ʼ to'g'ri belgilar bilan), kirill va "yangi lotin" (Ş, Ç, Ğ). | [Tavsif](https://eduhakimov.github.io/ishlar/d-lotin-kirill.html) |
 | [Stipendiya va hujjat chek-listi](https://github.com/eduhakimov/hujjat-cheklisti) | Stipendiya, grant, konferensiya, attestatsiya va xorijga safar uchun hujjat paketlarini kuzatuvchi dastur. | [v1.0.2](https://github.com/eduhakimov/hujjat-cheklisti/releases/latest) |
 | [Dars jadvali va deadline eslatuvchisi](https://github.com/eduhakimov/dars-jadvali) | O'qituvchi uchun haftalik dars jadvali. | [v1.0.2](https://github.com/eduhakimov/dars-jadvali/releases/latest) |
 | [Inglizcha so'z kartochkalari](https://github.com/eduhakimov/soz-kartochkalari) | Inglizcha so'zlarni kartochkalar orqali yodlash dasturi. | [v1.0.2](https://github.com/eduhakimov/soz-kartochkalari/releases/latest) |
@@ -88,14 +88,14 @@ Windows 10/11 uchun 39 ta dastur. Hammasi internetsiz ishlaydi, o'zbek, rus va i
 
 | Dastur | Tavsif | Yuklab olish |
 |---|---|---|
-| [Yangi kompyuter o'rnatuvchisi](https://github.com/eduhakimov/yangi-kompyuter) | Kompyuter ustalari uchun. | [v1.0.2](https://github.com/eduhakimov/yangi-kompyuter/releases/latest) |
-| [Diagnostika hisoboti](https://github.com/eduhakimov/diagnostika-hisoboti) | Kompyuter servis markazlari uchun. | [v1.0.2](https://github.com/eduhakimov/diagnostika-hisoboti/releases/latest) |
+| [Yangi kompyuter o'rnatuvchisi](https://eduhakimov.github.io/ishlar/d-yangi-kompyuter.html) | Kompyuter ustalari uchun. | [Tavsif](https://eduhakimov.github.io/ishlar/d-yangi-kompyuter.html) |
+| [Diagnostika hisoboti](https://eduhakimov.github.io/ishlar/d-diagnostika-hisoboti.html) | Kompyuter servis markazlari uchun. | [Tavsif](https://eduhakimov.github.io/ishlar/d-diagnostika-hisoboti.html) |
 | [Drayver zaxiralovchi](https://github.com/eduhakimov/drayver-zaxira) | Windows'ni qayta o'rnatishdan oldin uchinchi tomon drayverlarini sinflar bo'yicha papkalarga eksport qiladi, manifest va ZIP arxiv yaratadi, keyin ula | [v1.0.2](https://github.com/eduhakimov/drayver-zaxira/releases/latest) |
-| [Servis jurnali](https://github.com/eduhakimov/servis-jurnali) | Kompyuter va texnika ta'mirlash ustaxonasi uchun jurnal. | [v1.0.2](https://github.com/eduhakimov/servis-jurnali/releases/latest) |
+| [Servis jurnali](https://github.com/eduhakimov/servis-jurnali) | Kompyuter va texnika ta'mirlash ustaxonasi uchun jurnal. | [v1.0.3](https://github.com/eduhakimov/servis-jurnali/releases/latest) |
 | [Disk tahlilchisi](https://github.com/eduhakimov/disk-tahlilchisi) | Disk va papkalarda joyni nima egallayotganini ko'rsatadi. | [v1.0.2](https://github.com/eduhakimov/disk-tahlilchisi/releases/latest) |
-| [Tarmoq skaneri](https://github.com/eduhakimov/tarmoq-skaneri) | Mahalliy tarmoqdagi qurilmalarni topadi. | [v1.1.2](https://github.com/eduhakimov/tarmoq-skaneri/releases/latest) |
-| [Bootable USB yordamchisi](https://github.com/eduhakimov/bootable-usb) | Windows yoki Linux ISO faylidan yuklanadigan USB fleshka yaratish uchun 3 qadamli usta. | [v1.0.2](https://github.com/eduhakimov/bootable-usb/releases/latest) |
-| [Printer ulash](https://github.com/eduhakimov/printer-ulash) | Tashkilot tarmog'ida printerni bir kompyuterdan boshqalariga ulashish va ularga ulanish uchun dastur. | [v3.1.2](https://github.com/eduhakimov/printer-ulash/releases/latest) |
+| [Tarmoq skaneri](https://eduhakimov.github.io/ishlar/d-tarmoq-skaneri.html) | Mahalliy tarmoqdagi qurilmalarni topadi. | [Tavsif](https://eduhakimov.github.io/ishlar/d-tarmoq-skaneri.html) |
+| [Bootable USB yordamchisi](https://eduhakimov.github.io/ishlar/d-bootable-usb.html) | Windows yoki Linux ISO faylidan yuklanadigan USB fleshka yaratish uchun 3 qadamli usta. | [Tavsif](https://eduhakimov.github.io/ishlar/d-bootable-usb.html) |
+| [Printer ulash](https://eduhakimov.github.io/ishlar/d-printer-ulash.html) | Tashkilot tarmog'ida printerni bir kompyuterdan boshqalariga ulashish va ularga ulanish uchun dastur. | [Tavsif](https://eduhakimov.github.io/ishlar/d-printer-ulash.html) |
 
 **Fayllar va hujjatlar / Files and documents**
 
@@ -106,9 +106,9 @@ Windows 10/11 uchun 39 ta dastur. Hammasi internetsiz ishlaydi, o'zbek, rus va i
 | [Ommaviy nom o'zgartiruvchi](https://github.com/eduhakimov/ommaviy-nom) | Ko'p fayl va papkalarni qoidalar asosida qayta nomlash dasturi. | [v1.0.2](https://github.com/eduhakimov/ommaviy-nom/releases/latest) |
 | [Kunlik zaxira](https://github.com/eduhakimov/kunlik-zaxira) | Papkalarni boshqa diskka, fleshkaga yoki tarmoq papkasiga jadval bo'yicha zaxiralaydi. | [v1.1.2](https://github.com/eduhakimov/kunlik-zaxira/releases/latest) |
 | [O'chirish uchun menejeri](https://github.com/eduhakimov/ochirish-menejeri) | Keraksiz fayllar uchun kutish papkasi. | [v1.0.2](https://github.com/eduhakimov/ochirish-menejeri/releases/latest) |
-| [PDF asboblari](https://github.com/eduhakimov/pdf-asboblari) | PDF fayllar bilan ishlash uchun oflayn asboblar to'plami. | [v1.0.2](https://github.com/eduhakimov/pdf-asboblari/releases/latest) |
+| [PDF asboblari](https://eduhakimov.github.io/ishlar/d-pdf-asboblari.html) | PDF fayllar bilan ishlash uchun oflayn asboblar to'plami. | [Tavsif](https://eduhakimov.github.io/ishlar/d-pdf-asboblari.html) |
 | [Ariza va shablon to'ldirgich](https://github.com/eduhakimov/shablon-toldirgich) | Word (.docx) shablonlarini saqlangan shaxsiy ma'lumotlar bilan to'ldiruvchi oflayn dastur. | [v1.0.2](https://github.com/eduhakimov/shablon-toldirgich/releases/latest) |
-| [Skan hujjatlar arxivi](https://github.com/eduhakimov/skan-arxivi) | Skanlar, foto va PDF hujjatlar uchun oflayn arxiv. | [v1.0.2](https://github.com/eduhakimov/skan-arxivi/releases/latest) |
+| [Skan hujjatlar arxivi](https://eduhakimov.github.io/ishlar/d-skan-arxivi.html) | Skanlar, foto va PDF hujjatlar uchun oflayn arxiv. | [Tavsif](https://eduhakimov.github.io/ishlar/d-skan-arxivi.html) |
 
 **Shaxsiy samaradorlik / Personal productivity**
 
