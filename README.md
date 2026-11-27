@@ -26,7 +26,9 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - 🧾 **6 registration certificates** for software and databases (Ministry of Justice of Uzbekistan)
 - 🏅 **Beruniy State Scholarship** holder (2024/2025); bachelor's degree with honours (GPA 4.92)
 - 🎓 **45 international certificates**: Google Certified Educator, IBM, Adobe, Google UX, CalArts, Cisco, ISO/IEC 27001 — [verified list](https://eduhakimov.github.io/yutuqlar/)
-- 🧑‍🏫 Free interactive course **"Computer Literacy"** (72 lessons, Uzbek) — [eduhakimov.github.io/savodxonlik](https://eduhakimov.github.io/savodxonlik/)
+- 🧑‍🏫 Free interactive course **"Computer Literacy"** (72 lessons; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/savodxonlik](https://eduhakimov.github.io/savodxonlik/)
+- 🎨 Interactive course **"Computer Graphics"** (15 lectures + 21 practicals: Photoshop, Illustrator, CorelDRAW, InDesign) — [eduhakimov.github.io/grafika](https://eduhakimov.github.io/grafika/)
+- 🎬 Interactive course **"Computer Animation"** (15 lectures + 21 labs: 2D/3D, rigging, physics, particles, rendering) — [eduhakimov.github.io/animatsiya](https://eduhakimov.github.io/animatsiya/)
 
 ### 🇺🇿 O'zbekcha
 
