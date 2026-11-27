@@ -27,8 +27,9 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - 🏅 **Beruniy State Scholarship** holder (2024/2025); bachelor's degree with honours (GPA 4.92)
 - 🎓 **45 international certificates**: Google Certified Educator, IBM, Adobe, Google UX, CalArts, Cisco, ISO/IEC 27001 — [verified list](https://eduhakimov.github.io/yutuqlar/)
 - 🧑‍🏫 Free interactive course **"Computer Literacy"** (72 lessons; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/savodxonlik](https://eduhakimov.github.io/savodxonlik/)
-- 🎨 Interactive course **"Computer Graphics"** (15 lectures + 21 practicals: Photoshop, Illustrator, CorelDRAW, InDesign) — [eduhakimov.github.io/grafika](https://eduhakimov.github.io/grafika/)
-- 🎬 Interactive course **"Computer Animation"** (15 lectures + 21 labs: 2D/3D, rigging, physics, particles, rendering) — [eduhakimov.github.io/animatsiya](https://eduhakimov.github.io/animatsiya/)
+- 🎨 Interactive course **"Computer Graphics"** (15 lectures + 21 practicals: Photoshop, Illustrator, CorelDRAW, InDesign; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/grafika](https://eduhakimov.github.io/grafika/)
+- 🎬 Interactive course **"Computer Animation"** (15 lectures + 21 labs: 2D/3D, rigging, physics, particles, rendering; Uzbek, English, Russian, Chinese) — [eduhakimov.github.io/animatsiya](https://eduhakimov.github.io/animatsiya/)
+- 🐍 Interactive course **"Programming Fundamentals"** (12 lectures + 21 practicals, Python in the browser with auto-checked tasks) — [eduhakimov.github.io/dasturlash](https://eduhakimov.github.io/dasturlash/)
 
 ### 🇺🇿 O'zbekcha
 
