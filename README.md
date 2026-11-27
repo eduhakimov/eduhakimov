@@ -39,6 +39,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Computer Organization"** (15 lectures + 21 practicals: CPU, memory, I/O and interrupts in simulators) — [eduhakimov.github.io/kompyuter-tashkil-etish](https://eduhakimov.github.io/kompyuter-tashkil-etish/)
 - Interactive course **"Business Process Design and Programming"** (15 lectures + 21 lab works: BPMN, workflows and automation) — [eduhakimov.github.io/biznes-jarayonlari](https://eduhakimov.github.io/biznes-jarayonlari/)
 - Interactive course **"Computer Network Administration"** (15 lectures + 21 practicals: services, monitoring, security and automation) — [eduhakimov.github.io/tarmoq-boshqaruvi](https://eduhakimov.github.io/tarmoq-boshqaruvi/)
+- Interactive course **"Operating Systems"** (14 lectures + 21 lab works: Windows and Linux, processes, memory, file systems and a bash terminal) — [eduhakimov.github.io/operatsion-tizimlar](https://eduhakimov.github.io/operatsion-tizimlar/)
 
 ### 🇺🇿 O'zbekcha
 
