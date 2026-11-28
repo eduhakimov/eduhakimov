@@ -42,6 +42,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Operating Systems"** (14 lectures + 21 lab works: Windows and Linux, processes, memory, file systems and a bash terminal) — [eduhakimov.github.io/operatsion-tizimlar](https://eduhakimov.github.io/operatsion-tizimlar/)
 - Interactive course **"Data Warehousing and Data Mining"** (15 lectures + 21 practicals: data warehouses, OLAP and mining algorithms) — [eduhakimov.github.io/data-mining](https://eduhakimov.github.io/data-mining/)
 - Interactive course **"Modern Technical Devices and Their Use"** (15 lectures + 21 lab works: gadgets, peripherals and multimedia devices) — [eduhakimov.github.io/texnik-vositalar](https://eduhakimov.github.io/texnik-vositalar/)
+- Interactive course **"Computer Maintenance and Repair"** (15 lectures + 21 lab works: diagnostics, assembly and repair simulators) — [eduhakimov.github.io/texnik-xizmat](https://eduhakimov.github.io/texnik-xizmat/)
 
 ### 🇺🇿 O'zbekcha
 
