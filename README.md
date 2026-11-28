@@ -51,6 +51,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Cloud Technologies"** (15 lectures + 21 lab works: IaaS, PaaS, SaaS, virtualization, containers and cloud services) — [eduhakimov.github.io/bulutli-texnologiyalar](https://eduhakimov.github.io/bulutli-texnologiyalar/)
 - Interactive course **"Information Systems Design"** (15 lectures + 21 practicals: requirements, UML, architecture and system design) — [eduhakimov.github.io/at-loyihalash](https://eduhakimov.github.io/at-loyihalash/)
 - Interactive course **"Microcontrollers and Programming"** (15 lectures + 21 lab works: an in-browser Arduino Uno/ESP32 simulator in every lesson) — [eduhakimov.github.io/mikrokontroller](https://eduhakimov.github.io/mikrokontroller/)
+- Interactive course **"Introduction to Machine Learning"** (15 lectures + 21 lab works: regression, classification, clustering and neural networks) — [eduhakimov.github.io/mashinali-oqitish](https://eduhakimov.github.io/mashinali-oqitish/)
 
 ### 🇺🇿 O'zbekcha
 
