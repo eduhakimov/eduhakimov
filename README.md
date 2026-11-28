@@ -47,6 +47,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Information Technologies in Technical Systems"** (12 lectures + 12 practicals + 12 lab works, with food-production examples) — [eduhakimov.github.io/texnik-tizimlarda-at](https://eduhakimov.github.io/texnik-tizimlarda-at/)
 - Interactive course **"Artificial Intelligence: Using Modern AI Tools"** (12 lectures + 12 practicals: tokens, prompt engineering, Claude, ChatGPT, Gemini, Copilot, DeepSeek) — [eduhakimov.github.io/sunniy-intellekt](https://eduhakimov.github.io/sunniy-intellekt/)
 - Interactive course **"CMS Systems"** (15 lectures + 21 lab works: WordPress-style site building, themes, plugins and content management) — [eduhakimov.github.io/cms-tizimlari](https://eduhakimov.github.io/cms-tizimlari/)
+- Interactive course **"Parallel and Distributed Computing in Information Security"** (9 lectures + 15 practicals: parallel algorithms, distributed systems and cryptanalysis) — [eduhakimov.github.io/parallel-hisoblash](https://eduhakimov.github.io/parallel-hisoblash/)
 
 ### 🇺🇿 O'zbekcha
 
