@@ -44,6 +44,7 @@ I teach computer graphics as a lecturer at Andijan State University and research
 - Interactive course **"Modern Technical Devices and Their Use"** (15 lectures + 21 lab works: gadgets, peripherals and multimedia devices) — [eduhakimov.github.io/texnik-vositalar](https://eduhakimov.github.io/texnik-vositalar/)
 - Interactive course **"Computer Maintenance and Repair"** (15 lectures + 21 lab works: diagnostics, assembly and repair simulators) — [eduhakimov.github.io/texnik-xizmat](https://eduhakimov.github.io/texnik-xizmat/)
 - Interactive course **"Innovation and Project Management"** (9 lectures + 15 practicals: innovation, project planning and risk management) — [eduhakimov.github.io/innovatsiya-loyiha](https://eduhakimov.github.io/innovatsiya-loyiha/)
+- Interactive course **"Information Technologies in Technical Systems"** (12 lectures + 12 practicals + 12 lab works, with food-production examples) — [eduhakimov.github.io/texnik-tizimlarda-at](https://eduhakimov.github.io/texnik-tizimlarda-at/)
 
 ### 🇺🇿 O'zbekcha
 
